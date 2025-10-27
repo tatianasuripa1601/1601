@@ -1,0 +1,18 @@
+h1 {color: orange;} /*css for 1*/
+
+.text-blue {color: blue; } /*class selector*/
+
+#main-title {text-align: center;} /*id selector*/
+
+/*ID > class > element*/
+/*Id приоритетнее Class,а Class приоритетнее Element*/
+
+p {color: red;} /*name*/
+p {color: #00ff00} /*Hex*/
+p {color: rgb(0, 0, 255);} /*Rgb*/
+
+body {background-color: aquamarine;}
+
+p {font-family: 'Times New Roman', Times, serif; font-size: 18px;}
+p {text-align: center;}
+table { border: 2px solid black; }
